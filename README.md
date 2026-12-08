@@ -1,42 +1,18 @@
-# Hi, I'm Jayshil 👋
+![Retro mountain banner for Jayshil Patel, Data Analytics and Cybersecurity](retro-mountains.png)
 
-I'm a final-year BTech Information Technology student preparing for Data Analyst internship opportunities. I’m interested in exploring data, finding useful patterns, and presenting insights clearly.
+# Hi, I'm Jayshil Patel 👋
 
-## Areas of Interest
+I'm a final-year B.Tech Information Technology student looking for a data analyst internship. I enjoy finding patterns in messy datasets and building dashboards that make those patterns easy to understand. I'm also exploring defensive cybersecurity, especially what logs can tell us about unusual activity.
 
-- Exploratory data analysis
-- Business and retail analytics
-- Data visualization and dashboards
-- Communicating data-driven insights
+## Featured project
 
-## Skills
+### [Sales Performance Analysis](https://github.com/jayshil55/sales-performance-analysis)
 
-**Familiar with**
-- Excel
-- Python
+I used Python to analyze 1,478 retail transactions, built a four-sheet Excel dashboard to summarize sales, and created a Streamlit app to explore the data by date, location, product, and customer type.
 
-**Currently learning**
-- SQL
-- Power BI
-- Git and GitHub
+[View the Excel dashboard](https://github.com/jayshil55/sales-performance-analysis/blob/master/Sales_Analysis_Dashboard.xlsx) · [Run the Streamlit app locally](https://github.com/jayshil55/sales-performance-analysis#how-to-run)
 
-## Tools
+## What I'm working on
 
-Excel · Python · SQL *(currently learning)* · Power BI *(currently learning)* · Git and GitHub *(currently learning)*
-
-## Projects
-
-- [Retail Sales Analysis repository](https://github.com/jayshil55/retail-sales-analysis)
-  The repository describes a retail sales dashboard and business insights analysis using Excel and Python. It currently contains no committed files, so this is a repository link—not a claim of a completed project.
-
-## Education
-
-- **Degree:** BTech in Information Technology
-- **Institution:** [Institution name]
-- **Expected graduation:** [Month, Year]
-
-## Contact
-
-- **Email:** [Your email address]
-- **LinkedIn:** [Your LinkedIn profile URL]
-- **GitHub:** [github.com/jayshil55](https://github.com/jayshil55)
+- **Data analytics:** I work with Excel and Python and am building my skills in SQL and Power BI.
+- **Defensive cybersecurity:** I'm learning about log analysis, network fundamentals, and security monitoring.
